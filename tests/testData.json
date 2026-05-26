@@ -1,0 +1,36 @@
+{
+  "validUser": {
+    "email": "registereduser@example.com",
+    "password": "Password123!"
+  },
+  "invalidUser": {
+    "email": "invalid@example.com",
+    "password": "WrongPass123!"
+  },
+  "products": [
+    {
+      "name": "Blue Top",
+      "path": "/product_details/1"
+    },
+    {
+      "name": "Men Tshirt",
+      "path": "/product_details/2"
+    },
+    {
+      "name": "Sleeveless Dress",
+      "path": "/product_details/3"
+    }
+  ],
+  "demoblazeProducts": [
+    "Samsung galaxy s6",
+    "Nokia lumia 1520",
+    "Sony vaio i5"
+  ],
+  "payment": {
+    "nameOnCard": "Automation Tester",
+    "cardNumber": "4242424242424242",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2028"
+  }
+}
